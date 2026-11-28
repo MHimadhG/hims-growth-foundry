@@ -1,11 +1,10 @@
 import type { ReactNode } from "react";
-import { Facebook, Instagram, Linkedin, MessageCircle } from "lucide-react";
+import { Facebook, Linkedin, MessageCircle } from "lucide-react";
 import { LogoMark } from "./Logo";
 import { CONTACT, NAV, SERVICES, whatsappLink } from "./data";
 
 const SOCIAL = [
   { label: "Facebook", icon: Facebook, href: "https://www.facebook.com/share/1E8uPCWxBy/" },
-  { label: "Instagram", icon: Instagram, href: "https://www.instagram.com/azra_dan0/" },
   { label: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/in/himadh-g-9551b9223/" },
 ];
 
