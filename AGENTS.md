@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site structure
+- Single-page marketing site: sections live in src/components/site/*, content arrays in src/components/site/data.ts. Why: one place to edit copy and contact details.
+- Dark-only theme; brand gradient/glow tokens in src/styles.css. Why: design calls for navy/electric-blue/violet look.
