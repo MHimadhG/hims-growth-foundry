@@ -16,7 +16,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div>
-            <div className="flex items-center gap-2.5"><LogoMark /><span className="font-display text-lg font-semibold">NEXORA DIGITAL</span></div>
+            <div className="flex items-center gap-2.5"><LogoMark /><span className="font-display text-lg font-semibold">HIM'S DIGITAL</span></div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Websites, software and AI for businesses ready to grow. Proudly made in Sri Lanka.</p>
             <ul className="mt-6 flex gap-2">
               {SOCIAL.map(({ label, icon: Icon, href }) => (
