@@ -7,11 +7,11 @@ import {
 export const CONTACT = {
   email: "mhimadhg@gmail.com",
   phoneDisplay: "+94 751520296",
-  whatsappNumber: "94700000000",
+  whatsappNumber: "94751520296",
   location: "Colombo, Sri Lanka",
 };
 
-export const whatsappLink = (text = "Hi Nexora Digital, I'd like to discuss a project.") =>
+export const whatsappLink = (text = "Hi HIM'S DIGITAL, I am interested in your services.") =>
   `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(text)}`;
 
 export const NAV = [
@@ -61,4 +61,4 @@ export const TESTIMONIALS = [
 ];
 
 export const PROJECT_TYPES = ["Business website", "E-commerce website", "Custom web application", "AI chatbot", "Business automation", "Digital transformation", "Other"];
-export const BUDGETS = ["Under LKR 150,000", "LKR 150,000 – 400,000", "LKR 400,000 – 1,000,000", "Above LKR 1,000,000", "Not sure yet"];
+export const BUDGETS = ["LKR 19,999 – 49,999", "LKR 49,999 – 99,999", "LKR 99,999 – 150,000", "LKR 150,000+", "Not sure yet"];

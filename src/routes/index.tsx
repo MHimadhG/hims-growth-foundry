@@ -8,8 +8,8 @@ import { Testimonials } from "@/components/site/Testimonials";
 import { Contact } from "@/components/site/Contact";
 import { Footer, WhatsAppButton } from "@/components/site/Footer";
 
-const title = "Nexora Digital — Websites, Software & AI for Sri Lankan Businesses";
-const description = "Nexora Digital builds premium websites, e-commerce stores, custom web apps, AI chatbots and automation that help businesses grow.";
+const title = "HIM'S DIGITAL — Websites, Software & AI for Sri Lankan Businesses";
+const description = "HIM'S DIGITAL builds premium websites, e-commerce stores, custom web apps, AI chatbots and automation that help businesses grow.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

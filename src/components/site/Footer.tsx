@@ -1,13 +1,12 @@
 import type { ReactNode } from "react";
-import { Facebook, Instagram, Linkedin, MessageCircle, Github } from "lucide-react";
+import { Facebook, Instagram, Linkedin, MessageCircle } from "lucide-react";
 import { LogoMark } from "./Logo";
 import { CONTACT, NAV, SERVICES, whatsappLink } from "./data";
 
 const SOCIAL = [
-  { label: "Facebook", icon: Facebook, href: "#" },
-  { label: "Instagram", icon: Instagram, href: "#" },
-  { label: "LinkedIn", icon: Linkedin, href: "#" },
-  { label: "GitHub", icon: Github, href: "#" },
+  { label: "Facebook", icon: Facebook, href: "https://www.facebook.com/search/top?q=G%20Muhammad%20Himadh" },
+  { label: "Instagram", icon: Instagram, href: "https://www.instagram.com/himadh_g/" },
+  { label: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/search/results/all/?keywords=Himadh%20G" },
 ];
 
 export function Footer() {
@@ -20,7 +19,7 @@ export function Footer() {
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">Websites, software and AI for businesses ready to grow. Proudly made in Sri Lanka.</p>
             <ul className="mt-6 flex gap-2">
               {SOCIAL.map(({ label, icon: Icon, href }) => (
-                <li key={label}><a href={href} aria-label={label} className="grid size-10 place-items-center rounded-full border border-border text-muted-foreground transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:text-foreground"><Icon className="size-4" /></a></li>
+                <li key={label}><a href={href} aria-label={label} target="_blank" rel="noopener noreferrer" className="grid size-10 place-items-center rounded-full border border-border text-muted-foreground transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:text-foreground"><Icon className="size-4" /></a></li>
               ))}
             </ul>
           </div>
@@ -33,7 +32,7 @@ export function Footer() {
           </FooterCol>
         </div>
         <div className="mt-14 flex flex-col justify-between gap-4 border-t border-border pt-8 text-xs text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} Nexora Digital. A fictional company for demonstration.</p>
+          <p>© {new Date().getFullYear()} HIM'S DIGITAL.</p>
           <p>Designed & built with care in Colombo.</p>
         </div>
       </div>

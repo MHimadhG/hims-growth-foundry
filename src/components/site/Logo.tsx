@@ -15,10 +15,10 @@ export function LogoMark({ className = "size-8" }: { className?: string }) {
 
 export function Logo() {
   return (
-    <a href="#home" className="flex items-center gap-2.5" aria-label="Nexora Digital home">
+    <a href="#home" className="flex items-center gap-2.5" aria-label="HIM'S DIGITAL home">
       <LogoMark />
       <span className="font-display text-lg font-semibold tracking-tight">
-        NEXORA<span className="text-muted-foreground font-normal"> DIGITAL</span>
+        HIM'S<span className="text-muted-foreground font-normal"> DIGITAL</span>
       </span>
     </a>
   );

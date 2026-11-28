@@ -54,7 +54,7 @@ export function Contact() {
       <div className="pointer-events-none absolute bottom-0 left-1/2 h-[500px] w-[900px] -translate-x-1/2 rounded-full bg-primary-glow/15 blur-[140px]" />
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
-          <SectionHeading center={false} eyebrow="Contact" title={<>Let's build something <span className="text-gradient">remarkable</span></>} desc="Tell us about your project and get a free quote. Prefer chatting? Message us on WhatsApp." />
+          <SectionHeading center={false} eyebrow="Contact" title={<>Let's build something <span className="text-gradient">remarkable</span></>} desc="Tell us about your project and get a free quote — all prices are negotiable. Prefer chatting? Message us on WhatsApp." />
           <Reveal delay={120} className="mt-10 space-y-4">
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 rounded-2xl border border-border bg-card/60 p-5 transition-colors hover:border-success/50">
               <span className="grid size-11 place-items-center rounded-xl bg-success/15 text-success"><MessageCircle className="size-5" /></span>
@@ -94,6 +94,7 @@ export function Contact() {
                   <option value="" disabled>Select a budget range</option>
                   {BUDGETS.map((t) => <option key={t}>{t}</option>)}
                 </select>
+                <p className="text-xs text-muted-foreground">All prices are negotiable.</p>
               </Field>
               <Field label="Project description" name="description" error={errors.description} className="sm:col-span-2">
                 <textarea id="description" name="description" rows={5} placeholder="What are you looking to build? Any goals, deadlines or examples you like?" className={cn(field, "resize-none")} />

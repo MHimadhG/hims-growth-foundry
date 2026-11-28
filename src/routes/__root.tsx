@@ -82,10 +82,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Nexora Digital" },
+      { title: "HIM'S DIGITAL" },
       { name: "description", content: "Premium websites, software and AI for growing businesses in Sri Lanka." },
-      { name: "author", content: "Nexora Digital" },
-      { property: "og:title", content: "Nexora Digital" },
+      { name: "author", content: "HIM'S DIGITAL" },
+      { property: "og:title", content: "HIM'S DIGITAL" },
       { property: "og:description", content: "Premium websites, software and AI for growing businesses in Sri Lanka." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

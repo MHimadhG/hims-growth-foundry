@@ -18,7 +18,7 @@ export function Hero() {
             We Turn Ideas Into <span className="text-gradient">Digital Experiences.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            Nexora Digital helps ambitious businesses grow with high-converting websites, custom software and practical AI — designed in Sri Lanka, built to world-class standards.
+            HIM'S DIGITAL helps ambitious businesses grow with high-converting websites, custom software and practical AI — designed in Sri Lanka, built to world-class standards.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a href="#contact" className="group inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-3.5 font-medium text-primary-foreground shadow-glow transition-transform hover:scale-[1.03]">

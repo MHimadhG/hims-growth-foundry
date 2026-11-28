@@ -7,7 +7,7 @@ export function WhyUs() {
       <div className="pointer-events-none absolute left-0 top-1/3 h-[400px] w-[500px] rounded-full bg-primary/10 blur-[120px]" />
       <div className="relative mx-auto grid max-w-7xl gap-14 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <SectionHeading center={false} eyebrow="Why Nexora" title={<>A partner that builds for <span className="text-gradient">results</span></>} desc="We're a Sri Lankan team combining global product standards with a deep understanding of local customers, payments and languages." />
+          <SectionHeading center={false} eyebrow="Why HIM'S DIGITAL" title={<>A partner that builds for <span className="text-gradient">results</span></>} desc="We're a Sri Lankan team combining global product standards with a deep understanding of local customers, payments and languages." />
           <Reveal delay={120}>
             <a href="#contact" className="mt-8 inline-flex rounded-full border border-border bg-secondary/50 px-6 py-3 text-sm font-medium transition-colors hover:bg-secondary">Talk to our team</a>
           </Reveal>
