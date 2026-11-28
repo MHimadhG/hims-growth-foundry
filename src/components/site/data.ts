@@ -5,8 +5,8 @@ import {
 
 // Sample contact details — replace with the real ones before launch.
 export const CONTACT = {
-  email: "hello@nexora.example",
-  phoneDisplay: "+94 7X XXX XXXX",
+  email: "mhimadhg@gmail.com",
+  phoneDisplay: "+94 751520296",
   whatsappNumber: "94700000000",
   location: "Colombo, Sri Lanka",
 };
@@ -33,9 +33,9 @@ export const SERVICES: Service[] = [
 ];
 
 export const PROJECTS = [
-  { tag: "E-commerce", title: "Ceylon Leaf Co.", desc: "A tea retail store with a subscription box, multi-currency checkout and island-wide delivery tracking.", stack: ["Next-gen storefront", "Payments", "Inventory"], metric: "Concept project", hue: "258" },
-  { tag: "Restaurant", title: "Spice Harbour", desc: "A coastal restaurant site with a live menu, table reservations and WhatsApp ordering.", stack: ["Reservations", "Menu CMS", "WhatsApp orders"], metric: "Concept project", hue: "295" },
-  { tag: "Corporate", title: "Lanka Meridian Group", desc: "A corporate presence for a multi-division group, with investor pages and a careers portal.", stack: ["Multi-section CMS", "Careers portal", "Analytics"], metric: "Concept project", hue: "220" },
+  { tag: "E-commerce", title: "x", desc: "A tea retail store with a subscription box, multi-currency checkout and island-wide delivery tracking.", stack: ["Next-gen storefront", "Payments", "Inventory"], metric: "Concept project", hue: "258" },
+  { tag: "Restaurant", title: "Y", desc: "A coastal restaurant site with a live menu, table reservations and WhatsApp ordering.", stack: ["Reservations", "Menu CMS", "WhatsApp orders"], metric: "Concept project", hue: "295" },
+  { tag: "Corporate", title: "Z", desc: "A corporate presence for a multi-division group, with investor pages and a careers portal.", stack: ["Multi-section CMS", "Careers portal", "Analytics"], metric: "Concept project", hue: "220" },
 ];
 
 export const WHY: { icon: LucideIcon; title: string; desc: string }[] = [
@@ -55,9 +55,9 @@ export const PROCESS: { icon: LucideIcon; title: string; desc: string }[] = [
 ];
 
 export const TESTIMONIALS = [
-  { quote: "The new store feels like an international brand. Customers keep asking who built it.", name: "Sample Client A", role: "Retail business owner" },
-  { quote: "Their chatbot now handles most of our booking questions on WhatsApp, even late at night.", name: "Sample Client B", role: "Hospitality manager" },
-  { quote: "Clear timelines, weekly updates and no surprises on the invoice. Exactly what we needed.", name: "Sample Client C", role: "Operations director" },
+  { quote: "The new store feels like an international brand. Customers keep asking who built it.", name: "Sample Client X", role: "Retail business owner" },
+  { quote: "Their chatbot now handles most of our booking questions on WhatsApp, even late at night.", name: "Sample Client Y", role: "Hospitality manager" },
+  { quote: "Clear timelines, weekly updates and no surprises on the invoice. Exactly what we needed.", name: "Sample Client Z", role: "Operations director" },
 ];
 
 export const PROJECT_TYPES = ["Business website", "E-commerce website", "Custom web application", "AI chatbot", "Business automation", "Digital transformation", "Other"];
